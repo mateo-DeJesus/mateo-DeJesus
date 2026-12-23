@@ -4,25 +4,25 @@ Estudiante de programación en Chile y desarrollador **full stack trainee**. Me 
 
 ## Proyectos
 
-### [Codiruta](https://github.com/mateomweb/codiruta)
+### [Codiruta](https://github.com/mateo-DeJesus/codiruta)
 
-<a href="https://github.com/mateomweb/codiruta"><img src="https://raw.githubusercontent.com/mateomweb/codiruta/main/capturas/inicio-pc.png" width="640" alt="Codiruta"></a>
+<a href="https://github.com/mateo-DeJesus/codiruta"><img src="https://raw.githubusercontent.com/mateo-DeJesus/codiruta/main/capturas/inicio-pc.png" width="640" alt="Codiruta"></a>
 
 Academia para aprender a programar en español, con 48 cursos y un laboratorio que ejecuta código en el navegador. **[Está en línea](https://devforge-academy.devforge-edge.workers.dev).**
 
 `React` `TypeScript` `Cloudflare Workers` `D1`
 
-### [EmprendeFlow](https://github.com/mateomweb/emprendeflow-app)
+### [EmprendeFlow](https://github.com/mateo-DeJesus/emprendeflow-app)
 
-<a href="https://github.com/mateomweb/emprendeflow-app"><img src="https://raw.githubusercontent.com/mateomweb/emprendeflow-app/main/docs/capturas/panel-pc.png" width="640" alt="EmprendeFlow"></a>
+<a href="https://github.com/mateo-DeJesus/emprendeflow-app"><img src="https://raw.githubusercontent.com/mateo-DeJesus/emprendeflow-app/main/docs/capturas/panel-pc.png" width="640" alt="EmprendeFlow"></a>
 
 Ventas, caja e inventario para pequeños negocios. Código completo, 327 pruebas y **[demo](https://emprendeflow.onrender.com)**.
 
 `React` `TypeScript` `Node.js` `Express` `SQLite`
 
-### [Santiago RP](https://github.com/mateomweb/santiago-rp)
+### [Santiago RP](https://github.com/mateo-DeJesus/santiago-rp)
 
-<a href="https://github.com/mateomweb/santiago-rp"><img src="https://raw.githubusercontent.com/mateomweb/santiago-rp/main/capturas/avenida-dia.jpg" width="640" alt="Santiago RP"></a>
+<a href="https://github.com/mateo-DeJesus/santiago-rp"><img src="https://raw.githubusercontent.com/mateo-DeJesus/santiago-rp/main/capturas/avenida-dia.jpg" width="640" alt="Santiago RP"></a>
 
 Videojuego de mundo abierto ambientado en una ciudad chilena. En desarrollo.
 
