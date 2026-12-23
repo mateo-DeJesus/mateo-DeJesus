@@ -20,6 +20,14 @@ Ventas, caja e inventario para pequeños negocios. Código completo, 327 pruebas
 
 `React` `TypeScript` `Node.js` `Express` `SQLite`
 
+### [ConnectVerse](https://github.com/mateo-DeJesus/connectverse)
+
+<a href="https://github.com/mateo-DeJesus/connectverse"><img src="https://raw.githubusercontent.com/mateo-DeJesus/connectverse/main/docs/capturas/inicio.png" width="640" alt="ConnectVerse"></a>
+
+Red privada para grupos, con chat, videollamadas, tareas y calendario. Código completo y 267 pruebas automáticas.
+
+`React` `TypeScript` `FastAPI` `PostgreSQL` `WebRTC`
+
 ### [Santiago RP](https://github.com/mateo-DeJesus/santiago-rp)
 
 <a href="https://github.com/mateo-DeJesus/santiago-rp"><img src="https://raw.githubusercontent.com/mateo-DeJesus/santiago-rp/main/capturas/avenida-dia.jpg" width="640" alt="Santiago RP"></a>
